@@ -1,4 +1,4 @@
-Welcome to the tinysteps-todolist wiki!
+Welcome to the **tinysteps-todolist** wiki!
 
 # Roadmap
 
