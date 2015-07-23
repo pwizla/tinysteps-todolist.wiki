@@ -6,8 +6,11 @@ Lists all the currently identified tasks to complete before shipping releases.
 
 ##### Typographic conventions
 
-*Items in italics* have yet to be defined more precisely.   
-~~Crossed out items~~ are completed tasks.
+* *Items in italics* have yet to be defined more precisely.   
+* ~~Crossed out items~~ are completed tasks.
+
+> Blockquotes are notes for work in-progress.
+
 
 ## Target release: 1.0 Beta
 
@@ -50,6 +53,13 @@ In the likes of the Mobile First / Progressive Enhancement / Responsive Web Desi
         - Create an hamburger icon with pure CSS
         - Bind clicking on the hamburger icon to a jQuery event
     - Provide a Close button to hide the Settings Panel
+        - Write it in the index.html
+        - Decide about the styling of the button  and code it with CSS
+> probably a simple "Close" text to fit the flat / minimalist interface
+
+        - Bind the click on this "Close" button to some (existing) jQuery code
+> the same toggle function used to show the panel from the hamburger icon, most probably
+
 - Make the Done list hidable with an option
     - ~~Write a jQuery function that toggles display of the "Done" list~~
     - ~~Bind the function to a click on a checkbox available in the Settings panel~~
