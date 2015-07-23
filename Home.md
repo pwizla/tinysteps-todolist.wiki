@@ -9,7 +9,7 @@ Lists all the currently identified tasks to complete before shipping releases.
 *Items in italics* have yet to be defined more precisely.   
 ~~Crossed out items~~ are completed tasks.
 
-## Beta
+## Target release: 1.0 Beta
 
 All these features and their tasks (and sub-tasks where needed) must be completed before releasing the beta version.
 
