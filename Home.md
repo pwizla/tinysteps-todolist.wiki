@@ -40,12 +40,16 @@ In the likes of the Mobile First / Progressive Enhancement / Responsive Web Desi
 
 #### UI customization
 
+##### Settings Panel
+
 - ~~Create a Settings panel that slides from the right of the page.~~
 - *Define all options available in the Settings panel.*
 - *Define a style guide for the Settings panel content.*
-- Provide an hamburger icon control to show/hide the Settings panel
-    - Create an hamburger icon with pure CSS
-    - Bind clicking on the hamburger icon to a jQuery event
+- Handle panel display
+    - Provide an hamburger icon control to show the Settings panel
+        - Create an hamburger icon with pure CSS
+        - Bind clicking on the hamburger icon to a jQuery event
+    - Provide a Close button to hide the Settings Panel
 - Make the Done list hidable with an option
     - ~~Write a jQuery function that toggles display of the "Done" list~~
     - ~~Bind the function to a click on a checkbox available in the Settings panel~~
