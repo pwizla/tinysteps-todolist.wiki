@@ -20,8 +20,6 @@ All these features and their tasks (and sub-tasks where needed) must be complete
 
 #### Fix basic UI issues
 
-- Fallback on jQuery CDN (see [issue #28](https://github.com/pwizla/tinysteps-todolist/issues/28)) 
-- Fallback on jQuery UI CDN (see [issue #29](https://github.com/pwizla/tinysteps-todolist/issues/29))   
 - Make buttons real buttons (semantically; see [issue #13](https://github.com/pwizla/tinysteps-todolist/issues/13))
 - Disable (or hide?) the "All Done!", "Undo All" and "Delete All" buttons when they are useless (see [issue #12](https://github.com/pwizla/tinysteps-todolist/issues/12))
 
@@ -54,7 +52,12 @@ In the likes of the Mobile First / Progressive Enhancement / Responsive Web Desi
 
 - *Define all options available in the Settings panel.*
 - *Define a style guide for the Settings panel content.*
-- Provide option to turn on/off lists resizing (see [issue #27](https://github.com/pwizla/tinysteps-todolist/issues/27))   
+- Provide option to turn on/off lists resizing (see [issue #27](https://github.com/pwizla/tinysteps-todolist/issues/27)) 
+
+### "Offline" management
+
+- Fallback on jQuery CDN (see [issue #28](https://github.com/pwizla/tinysteps-todolist/issues/28)) 
+- Fallback on jQuery UI CDN (see [issue #29](https://github.com/pwizla/tinysteps-todolist/issues/29))     
 
 ### Documentation
 
