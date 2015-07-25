@@ -1,16 +1,16 @@
 This page features all completed tasks while developing the "My Todo List" web app :-)
 
-#### Tasks handling
+# Tasks handling
 
 - Implement task re-ordering by drag'n'drop
 
-#### Save / Restore
+# Save / Restore
 
 - Save lists content (HTML5 LocalStorage)
 
-#### UI customization
+# UI customization
 
-##### Settings Panel
+## Settings Panel
 
 - Create a Settings panel that slides from the right of the page.
 - Handle panel display
