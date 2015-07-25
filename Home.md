@@ -50,3 +50,7 @@ In the likes of the Mobile First / Progressive Enhancement / Responsive Web Desi
 
 - *Define all options available in the Settings panel.*
 - *Define a style guide for the Settings panel content.*
+
+### Documentation
+
+- Create in-app tutorial (see [issue #11](https://github.com/pwizla/tinysteps-todolist/issues/11))
