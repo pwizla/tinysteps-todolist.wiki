@@ -6,7 +6,7 @@ Lists all the currently identified tasks to complete before shipping releases.
 
 ##### Typographic conventions
 
-* *Items in italics* have yet to be defined more precisely.   
+*Items in italics* have yet to be defined more precisely.   
 
 > Blockquotes are notes for work in-progress.
 
