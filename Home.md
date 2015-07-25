@@ -7,7 +7,6 @@ Lists all the currently identified tasks to complete before shipping releases.
 ##### Typographic conventions
 
 * *Items in italics* have yet to be defined more precisely.   
-* ~~Crossed out items~~ are completed tasks.
 
 > Blockquotes are notes for work in-progress.
 
