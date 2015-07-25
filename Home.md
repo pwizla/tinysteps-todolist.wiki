@@ -3,7 +3,7 @@ Welcome to the **tinysteps-todolist** wiki!
 # Roadmap
 
 Lists all the currently identified tasks to complete before shipping releases. All task should have an issue attached issue.   
-The [Accomplishments](https://github.com/pwizla/tinysteps-todolist/wiki/Accomplishments) lists what's already been done.
+The [Accomplishments](https://github.com/pwizla/tinysteps-todolist/wiki/Accomplishments) page lists what's already been done.
 
 ##### Typographic conventions
 
