@@ -1,4 +1,5 @@
-This page features all completed tasks while developing the "My Todo List" web app :-)
+This page features all completed tasks while developing the "My Todo List" web app :-)   
+Information about work in progress is on the [Home](https://github.com/pwizla/tinysteps-todolist/wiki) page of this wiki.
 
 # Tasks handling
 
