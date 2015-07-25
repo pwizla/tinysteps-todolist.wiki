@@ -32,7 +32,6 @@ In the likes of the Mobile First / Progressive Enhancement / Responsive Web Desi
 
 #### Tasks handling
 
-- ~~Implement task re-ordering by drag'n'drop~~
 - Implement the sub-task feature (see [issue #15](https://github.com/pwizla/tinysteps-todolist/issues/15))
 - Make tasks editable (see [issue #2](https://github.com/pwizla/tinysteps-todolist/issues/2))
 
@@ -43,24 +42,11 @@ In the likes of the Mobile First / Progressive Enhancement / Responsive Web Desi
 
 #### UI customization
 
+##### Main Panel
+
+- Display tooltips when hovering buttons
+
 ##### Settings Panel
 
-- ~~Create a Settings panel that slides from the right of the page.~~
 - *Define all options available in the Settings panel.*
 - *Define a style guide for the Settings panel content.*
-- Handle panel display
-    - Provide an hamburger icon control to show the Settings panel
-        - Create an hamburger icon with pure CSS
-        - Bind clicking on the hamburger icon to a jQuery event
-    - Provide a Close button to hide the Settings Panel
-        - Write it in the index.html
-        - Decide about the styling of the button  and code it with CSS
-> probably a simple "Close" text to fit the flat / minimalist interface
-
-        - Bind the click on this "Close" button to some (existing) jQuery code
-> the same toggle function used to show the panel from the hamburger icon, most probably
-
-- Make the Done list hidable with an option
-    - ~~Write a jQuery function that toggles display of the "Done" list~~
-    - ~~Bind the function to a click on a checkbox available in the Settings panel~~
-    - Stylize the checkbox according to the Settings styleguide
