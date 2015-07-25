@@ -2,7 +2,8 @@ Welcome to the **tinysteps-todolist** wiki!
 
 # Roadmap
 
-Lists all the currently identified tasks to complete before shipping releases.   
+Lists all the currently identified tasks to complete before shipping releases.  
+Also have a look at the [Accomplishments](https://github.com/pwizla/tinysteps-todolist/wiki/Accomplishments) page if you want to know what's already been done.
 
 ##### Typographic conventions
 
