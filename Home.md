@@ -38,7 +38,7 @@ In the likes of the Mobile First / Progressive Enhancement / Responsive Web Desi
 #### Save / Restore
 
 - ~~Save lists content (HTML5 LocalStorage)~~
-- Give the ability to create and save multiple todo lists.
+- Give the ability to create and save multiple todo lists
 
 #### UI customization
 
