@@ -20,6 +20,7 @@ All these features and their tasks (and sub-tasks where needed) must be complete
 
 #### Fix basic UI issues
 
+- Fallback on jQuery CDN (see [issue #28](https://github.com/pwizla/tinysteps-todolist/issues/28))   
 - Make buttons real buttons (semantically; see [issue #13](https://github.com/pwizla/tinysteps-todolist/issues/13))
 - Disable (or hide?) the "All Done!", "Undo All" and "Delete All" buttons when they are useless (see [issue #12](https://github.com/pwizla/tinysteps-todolist/issues/12))
 
