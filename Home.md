@@ -37,7 +37,6 @@ In the likes of the Mobile First / Progressive Enhancement / Responsive Web Desi
 
 #### Save / Restore
 
-- ~~Save lists content (HTML5 LocalStorage)~~
 - Give the ability to create and save multiple todo lists (see [issue #14](https://github.com/pwizla/tinysteps-todolist/issues/14))
 
 #### UI customization
