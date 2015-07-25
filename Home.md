@@ -28,6 +28,9 @@ All these features and their tasks (and sub-tasks where needed) must be complete
 In the likes of the Mobile First / Progressive Enhancement / Responsive Web Design philosophies.   
 *Topic and content to be defined*.
 
+#### Customizable layout
+- Make lists resizable (see [issue #26](https://github.com/pwizla/tinysteps-todolist/issues/26))   
+
 ### Features
 
 #### Tasks handling
