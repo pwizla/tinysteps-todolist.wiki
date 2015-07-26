@@ -54,6 +54,7 @@ In the likes of the Mobile First / Progressive Enhancement / Responsive Web Desi
 - *Define all options available in the Settings panel.*
 - *Define a style guide for the Settings panel content.*
 - Provide option to turn on/off lists resizing (see [issue #27](https://github.com/pwizla/tinysteps-todolist/issues/27)) 
+- Provide option to turn on/off delete on double click (see [issue #33](https://github.com/pwizla/tinysteps-todolist/issues/33))   
 - Show app version and link to author (see [issue #30](https://github.com/pwizla/tinysteps-todolist/issues/30))   
 
 ### "Offline" management
