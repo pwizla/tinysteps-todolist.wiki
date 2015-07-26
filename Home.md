@@ -38,6 +38,10 @@ In the likes of the Mobile First / Progressive Enhancement / Responsive Web Desi
 
 #### UI customization
 
+##### Theming
+
+- Create dark theme (see [issue #34](https://github.com/pwizla/tinysteps-todolist/issues/34))   
+
 ##### Settings Panel
 
 - *Define all options available in the Settings panel.*
