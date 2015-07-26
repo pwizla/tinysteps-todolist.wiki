@@ -30,7 +30,6 @@ In the likes of the Mobile First / Progressive Enhancement / Responsive Web Desi
 
 - Implement the sub-task feature (see [issue #15](https://github.com/pwizla/tinysteps-todolist/issues/15))
 - Make tasks editable (see [issue #2](https://github.com/pwizla/tinysteps-todolist/issues/2))
-- Make completed tasks deletable one by one (see [issue #31](https://github.com/pwizla/tinysteps-todolist/issues/31))   
 
 #### Save / Restore
 
