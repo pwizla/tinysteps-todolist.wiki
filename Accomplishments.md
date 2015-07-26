@@ -4,6 +4,7 @@ Information about work in progress is on the [Home](https://github.com/pwizla/ti
 # Tasks handling
 
 - Implement task re-ordering by drag'n'drop
+- Make completed tasks deletable one by one
 
 # Save / Restore
 
