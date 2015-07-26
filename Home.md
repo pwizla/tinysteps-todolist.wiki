@@ -46,7 +46,7 @@ In the likes of the Mobile First / Progressive Enhancement / Responsive Web Desi
 
 ##### Main Panel
 
-- Display tooltips when hovering buttons (see [issue #25](https://github.com/pwizla/tinysteps-todolist/issues/25))
+- Display tooltips when hovering UI elements (see [issue #25](https://github.com/pwizla/tinysteps-todolist/issues/25))
 
 ##### Settings Panel
 
