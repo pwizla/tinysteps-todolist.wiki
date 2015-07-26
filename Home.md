@@ -58,3 +58,9 @@ In the likes of the Mobile First / Progressive Enhancement / Responsive Web Desi
 
 - Create in-app tutorial (see [issue #11](https://github.com/pwizla/tinysteps-todolist/issues/11))
 - Display tooltips when hovering UI elements (see [issue #25](https://github.com/pwizla/tinysteps-todolist/issues/25))
+
+## Target release: Undefined
+
+### Task handling
+
+- Find / filter tasks (see [issue #36](https://github.com/pwizla/tinysteps-todolist/issues/36))   
