@@ -45,10 +45,6 @@ In the likes of the Mobile First / Progressive Enhancement / Responsive Web Desi
 
 #### UI customization
 
-##### Main Panel
-
-- Display tooltips when hovering UI elements (see [issue #25](https://github.com/pwizla/tinysteps-todolist/issues/25))
-
 ##### Settings Panel
 
 - *Define all options available in the Settings panel.*
@@ -62,6 +58,7 @@ In the likes of the Mobile First / Progressive Enhancement / Responsive Web Desi
 - Fallback on jQuery CDN (see [issue #28](https://github.com/pwizla/tinysteps-todolist/issues/28)) 
 - Fallback on jQuery UI CDN (see [issue #29](https://github.com/pwizla/tinysteps-todolist/issues/29))     
 
-### Documentation
+### Documentation & In-app Help
 
 - Create in-app tutorial (see [issue #11](https://github.com/pwizla/tinysteps-todolist/issues/11))
+- Display tooltips when hovering UI elements (see [issue #25](https://github.com/pwizla/tinysteps-todolist/issues/25))
