@@ -5,13 +5,6 @@ Welcome to the **tinysteps-todolist** wiki!
 Lists all the currently identified tasks to complete before shipping releases. All task should have an issue attached issue.   
 The [Accomplishments](https://github.com/pwizla/tinysteps-todolist/wiki/Accomplishments) page lists what's already been done.
 
-##### Typographic conventions
-
-*Items in italics* have yet to be defined more precisely.   
-
-> Blockquotes are notes for work in-progress.
-
-
 ## Target release: 1.0 Beta
 
 All these features and their tasks (and sub-tasks where needed) must be completed before releasing the beta version.
