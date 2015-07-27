@@ -27,3 +27,7 @@ Information about work in progress is on the [Home](https://github.com/pwizla/ti
     - Write a jQuery function that toggles display of the "Done" list
     - Bind the function to a click on a checkbox available in the Settings panel
     - Stylize the checkbox according to the Settings styleguide
+
+# Documentation & In-app Help
+
+- Display tooltips when hovering UI elements
