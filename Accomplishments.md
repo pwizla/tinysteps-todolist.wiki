@@ -27,6 +27,16 @@ Information about work in progress is on the [Home](https://github.com/pwizla/ti
     - Write a jQuery function that toggles display of the "Done" list
     - Bind the function to a click on a checkbox available in the Settings panel
     - Stylize the checkbox according to the Settings styleguide
+- Provide option to turn on/off delete on Shift-click
+    - Add code in index.html to display the new option
+    - Code behavior with jQuery
+        - Create a boolean variable shiftClickDeletesCompletedItem and initialize value to True
+        - Detect click on related checkbox
+        - Click modifies the boolean (becomes False, for instance)
+        - Update code for Shift-Click function to take into account the value of this boolean
+
+
+
 
 # Documentation & In-app Help
 
