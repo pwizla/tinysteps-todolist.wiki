@@ -3,7 +3,9 @@ Welcome to the **tinysteps-todolist** wiki!
 # Roadmap
 
 Lists all the currently identified tasks to complete before shipping releases. All task should have an issue attached issue.   
-The [Accomplishments](https://github.com/pwizla/tinysteps-todolist/wiki/Accomplishments) page lists what's already been done.
+If you want to have a look at the history of this app:
+- the [Accomplishments](https://github.com/pwizla/tinysteps-todolist/wiki/Accomplishments) page lists what's already been done,
+- and the [Releases](https://github.com/pwizla/tinysteps-todolist/releases) page offers a recap of version history and features.
 
 ## Target release: 1.0 Beta
 
