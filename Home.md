@@ -15,6 +15,7 @@ All these features and their tasks (and sub-tasks where needed) must be complete
 
 - Make buttons real buttons (semantically; see [issue #13](https://github.com/pwizla/tinysteps-todolist/issues/13))
 - Disable (or hide?) the "All Done!", "Undo All" and "Delete All" buttons when they are useless (see [issue #12](https://github.com/pwizla/tinysteps-todolist/issues/12))
+- Update tooltips to display the "Shift-Click to DELETE" part only when Shift-Click is enabled in the Settings (see [issue #39](https://github.com/pwizla/tinysteps-todolist/issues/39))   
 
 #### Adaptive layout
 
@@ -39,7 +40,7 @@ In the likes of the Mobile First / Progressive Enhancement / Responsive Web Desi
 
 ##### Theming
 
-- Create dark theme (see [issue #34](https://github.com/pwizla/tinysteps-todolist/issues/34))   
+- Create more themes (or let the user choose font size, fonts, colors, etc.)   *To be determined.*
 
 ##### Settings Panel
 
