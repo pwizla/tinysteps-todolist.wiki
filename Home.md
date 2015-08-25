@@ -19,8 +19,10 @@ All these features and their tasks (and sub-tasks where needed) must be complete
 
 #### Adaptive layout
 
-In the likes of the Mobile First / Progressive Enhancement / Responsive Web Design philosophies.   
-*Topic and content to be defined*.
+In the likes of the Mobile First / Progressive Enhancement / Responsive Web Design philosophies.  
+- _Redesign the UI with a Mobile First approach (work in progress, needs more thinking)_
+- Apply principles of Progressive Enhancement to the app:
+    - Divide the main stylesheet into multiple stylesheets; in particular, create a 'theme' stylesheet used for the only few CSS declarations that differ between default and dark theme (see [issue #43](https://github.com/pwizla/tinysteps-todolist/issues/43))   
 
 #### Customizable layout
 - Make lists resizable (see [issue #26](https://github.com/pwizla/tinysteps-todolist/issues/26))   
